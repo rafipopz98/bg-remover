@@ -1,0 +1,64 @@
+:root {
+  --bg: #07070e;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-strong: rgba(255, 255, 255, 0.075);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text: #ededf6;
+  --text-muted: #9c9cb5;
+  --text-faint: #6f6f8a;
+  --accent-1: #8b5cf6;
+  --accent-2: #d946ef;
+  --accent-3: #22d3ee;
+  --grad: linear-gradient(120deg, #8b5cf6, #d946ef 55%, #22d3ee);
+  --radius: 20px;
+  --radius-sm: 12px;
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --shadow-lg: 0 30px 70px -20px rgba(0, 0, 0, 0.65);
+  --shadow-sm: 0 10px 30px -12px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100svh;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(217, 70, 239, 0.35);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-3);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
